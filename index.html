@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="An unofficial storefront concept for the Connecticut-built Spark Javelin.">
+  <title>Spark Javelin | Built in Connecticut</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Spark home">
+      <strong>SP<span>A</span>RK</strong><small>Cycleworks</small>
+    </a>
+    <nav id="primary-nav" aria-label="Primary navigation">
+      <a href="#fit">Find your setup</a>
+      <a href="#built">Built here</a>
+      <a href="#details">Details</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="header-cta" href="https://www.sparkcycleworks.com/index.php/contact/">Book a test ride</a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-media" src="assets/javelin-studio.jpg" alt="Spark Javelin electric motor-driven cycle in a studio">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">Hand built in North Branford, Connecticut</p>
+        <h1>Javelin</h1>
+        <p class="hero-lede">A made-to-order electric machine with a removable battery, motorcycle components, and a setup built around your ride.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#fit">Find your setup</a>
+          <a class="button secondary" href="https://www.sparkcycleworks.com/index.php/javelin-builder">Design yours</a>
+        </div>
+      </div>
+      <div class="hero-price">
+        <span>Current listed price</span>
+        <strong>$4,895</strong>
+        <small>Made to order · 4–6 week typical build time</small>
+      </div>
+    </section>
+
+    <section class="proof-strip" aria-label="Javelin highlights">
+      <div><strong>10 kW</strong><span>peak output</span></div>
+      <div><strong>30 mph</strong><span>shipped street configuration</span></div>
+      <div><strong>40 or 70 Ah</strong><span>removable battery</span></div>
+      <div><strong>VIN + MCO</strong><span>and bill of sale</span></div>
+    </section>
+
+    <section class="fit-section" id="fit">
+      <div class="section-intro">
+        <p class="eyebrow dark">Start with the ride</p>
+        <h2>Which Javelin fits your week?</h2>
+        <p>Choose how you ride to see the battery Spark lists for that kind of use. Range varies with speed, terrain, weather, rider weight, and riding style.</p>
+      </div>
+      <div class="fit-layout">
+        <div class="ride-panel">
+          <fieldset>
+            <legend>Typical daily round trip</legend>
+            <div class="segmented" role="group" aria-label="Daily distance">
+              <button type="button" data-distance="15" class="active">15 miles</button>
+              <button type="button" data-distance="30">30 miles</button>
+              <button type="button" data-distance="50">50 miles</button>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Most of the ride is</legend>
+            <label class="ride-choice active">
+              <input type="radio" name="ride" value="local" checked>
+              <span><strong>Local streets</strong><small>Mostly 10–25 mph</small></span>
+            </label>
+            <label class="ride-choice">
+              <input type="radio" name="ride" value="commute">
+              <span><strong>Mixed commute</strong><small>Mostly 25–45 mph</small></span>
+            </label>
+            <label class="ride-choice">
+              <input type="radio" name="ride" value="fast">
+              <span><strong>Higher-speed use</strong><small>45+ mph, where permitted</small></span>
+            </label>
+          </fieldset>
+        </div>
+        <aside class="recommendation" aria-live="polite">
+          <span class="result-label">Suggested starting point</span>
+          <h3 id="battery-result">40 Ah battery</h3>
+          <p id="range-result">Spark lists 50–100 miles at 10–25 mph.</p>
+          <div class="range-meter"><span id="range-fill"></span></div>
+          <small id="range-note">Your selected 15-mile day sits within the published range band.</small>
+          <a class="text-link" href="https://www.sparkcycleworks.com/index.php/contact/">Confirm your setup with the builders →</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="built-section" id="built">
+      <div class="built-media">
+        <img src="assets/javelin-road.jpg" alt="Black Spark Javelin photographed outdoors">
+      </div>
+      <div class="built-copy">
+        <p class="eyebrow">Not pulled from a warehouse</p>
+        <h2>Your bike meets its builders.</h2>
+        <p>Every Javelin is welded, wired, assembled, and road-tested by Spark’s team in Connecticut. The people building the bikes also handle sales and customer support.</p>
+        <ol class="process">
+          <li><span>01</span><div><strong>Choose your fit</strong><p>Rider height, battery, controls, lighting, and finish.</p></div></li>
+          <li><span>02</span><div><strong>Built to order</strong><p>Typical low-level customization is listed at 4–6 weeks.</p></div></li>
+          <li><span>03</span><div><strong>Road tested</strong><p>Each machine is checked before freight delivery.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="details-section" id="details">
+      <div class="section-intro light">
+        <p class="eyebrow">Know the machine</p>
+        <h2>Street clarity. Track capability.</h2>
+      </div>
+      <div class="mode-grid">
+        <article class="mode-card street">
+          <span class="mode-tag">As shipped</span>
+          <h3>Street configuration</h3>
+          <p class="mode-number">2 hp / 30 mph</p>
+          <p>Spark currently ships the Javelin as a motor-driven cycle. Registration and license rules vary by state, so check your local DMV.</p>
+        </article>
+        <article class="mode-card track">
+          <span class="mode-tag">Closed-course use</span>
+          <h3>Track mode</h3>
+          <p class="mode-number">Up to 10 kW peak</p>
+          <p>Spark lists 60+ mph in track mode. The Javelin is not designed or legal for highway use.</p>
+        </article>
+      </div>
+      <div class="spec-grid">
+        <div><span>Motor</span><strong>5 kW nominal<br>10 kW peak</strong></div>
+        <div><span>Battery</span><strong>72V 40 Ah<br>or 72V 70 Ah</strong></div>
+        <div><span>Seat height</span><strong>32–33 in</strong></div>
+        <div><span>Weight</span><strong>185 lb<br>with battery</strong></div>
+        <div><span>Capacity</span><strong>300 lb</strong></div>
+        <div><span>Wheels</span><strong>19 / 17 in<br>motorcycle tires</strong></div>
+      </div>
+    </section>
+
+    <section class="gallery-band">
+      <figure><img src="assets/javelin-detail.jpg" alt="Side detail of a Spark Javelin"></figure>
+      <figure class="wide"><img src="assets/javelin-studio.jpg" alt="Side profile of a silver Spark Javelin"></figure>
+      <figure><img src="assets/javelin-front.jpg" alt="Front view of a Spark Javelin"></figure>
+    </section>
+
+    <section class="faq-section" id="questions">
+      <div class="section-intro">
+        <p class="eyebrow dark">Before you order</p>
+        <h2>Good questions, answered early.</h2>
+      </div>
+      <div class="faq-list">
+        <details open><summary>Can I register a Javelin in my state?</summary><p>Spark supplies a VIN, manufacturer’s certificate of origin, and bill of sale. State classifications vary, so Spark recommends confirming requirements with your local DMV before ordering.</p></details>
+        <details><summary>Can I charge the battery away from the bike?</summary><p>Yes. The battery is removable, so it can be brought indoors for charging or storage.</p></details>
+        <details><summary>How far can it go?</summary><p>Spark publishes speed-dependent bands: 50–100 miles for the 40 Ah battery at 10–25 mph and 85–150 miles for the 70 Ah battery at that speed. Faster riding reduces range.</p></details>
+        <details><summary>How does delivery work?</summary><p>Spark lists freight delivery at about one week after the build is complete, with front wheel and handlebar installation required. Confirm current delivery details with the team when ordering.</p></details>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <img src="assets/javelin-road.jpg" alt="Spark Javelin ready to ride">
+      <div>
+        <p class="eyebrow">Built around your ride</p>
+        <h2>Meet the Javelin in Connecticut.</h2>
+        <p>Talk directly with the team that builds, tests, and supports every bike.</p>
+        <a class="button primary" href="https://www.sparkcycleworks.com/index.php/contact/">Book a test ride</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#top" aria-label="Spark home">
+      <strong>SP<span>A</span>RK</strong><small>Cycleworks</small>
+    </a>
+    <p>8 Commerce Drive, North Branford, CT · (800) 557-9598</p>
+    <p class="disclaimer">Unofficial concept mockup using public Spark Cycleworks content. Not affiliated with or endorsed by Spark Cycleworks. Product details should be confirmed with the manufacturer.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
